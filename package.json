@@ -1,6 +1,6 @@
 {
   "name": "@binarynoir/vitepress-reading-time-tag",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Write [[readingTime]] in VitePress 2 Markdown and get a \"Reading time\" tip block with the page's estimated reading time, calculated at build time.",
   "keywords": [
     "vitepress",
@@ -76,7 +76,7 @@
     "@types/node": "^26.6.4",
     "eslint": "^10.11.0",
     "eslint-config-prettier": "^10.1.8",
-    "markdown-it": "^15.0.2",
+    "markdown-it": "^15.0.3",
     "prettier": "^3.9.8",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
